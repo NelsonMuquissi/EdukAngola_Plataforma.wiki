@@ -63,7 +63,7 @@ Ser a maior plataforma de gestão educacional e cursos online em Angola e expand
 | Backend                   | Django / Django Rest Framework                 |
 | Frontend Web              | ReactJS / Next.js                              |
 | Banco de Dados            | PostgreSQL                                     |
-| Autenticação              | Django Auth + JWT (futuro)                     |
+| Autenticação              | Django Auth + JWT                              |
 | Armazenamento Arquivos    | S3-compatible storage (AWS/Minio)              |
 | Ambientes de Prova        | Docker / Kubernetes                            |
 | Player de Vídeo           | Plyr + DRM                                     |
